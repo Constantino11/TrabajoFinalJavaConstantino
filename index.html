@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convertidor de Monedas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simulador de Conversión de Monedas</h1>
+    <form id="converterForm">
+      <label for="amount">Monto:</label>
+      <input type="number" id="amount" required placeholder="Ej: 1000" />
+
+      <label for="fromCurrency">De:</label>
+      <select id="fromCurrency"></select>
+
+      <label for="toCurrency">A:</label>
+      <select id="toCurrency"></select>
+
+      <button type="submit">Convertir</button>
+    </form>
+
+    <div id="resultContainer"></div>
+  </div>
+
+  <script src="libs/sweetalert2.all.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
